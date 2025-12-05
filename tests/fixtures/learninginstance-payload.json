@@ -1,0 +1,20 @@
+{
+  "name": "AutoTest_LI",
+  "description": "Automation test learning instance",
+  "domainId": "33DED827-3DC4-4201-B478-7C15B94AF522",
+  "locale": "en-US",
+  "isCloudExtraction": false,
+  "domainLanguageId": "B62EFA19-3592-4D2B-910A-E9C1C7DAE1A9",
+  "isHeuristicFeedbackEnabled": true,
+  "isGenAIEnabled": true,
+  "genaiProvider": "Open_AI",
+  "isDefault": true,
+  "useGenai": true,
+  "domainLanguageProviderId": "D6CCA488-207A-4FCA-94E0-74E2FCA38B40",
+  "fields": [],
+  "tables": [],
+  "rules": [],
+  "genaiFeature": {
+    "tableFieldSupported": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "automation_anywhere",
+  "version": "1.0.0",
+  "main": "playwright.config.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sidd1311/automation_anywhere.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sidd1311/automation_anywhere/issues"
+  },
+  "homepage": "https://github.com/sidd1311/automation_anywhere#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
